@@ -1,0 +1,85 @@
+"facility_id","hospital_name","city","county","hospital_type","hospital_ownership","emergency_services","hospital_overall_rating","rating_status","total_population","median_age","median_household_income","poverty_rate","uninsured_rate","broadband_access","population_age_65_plus_pct","hcahps_record_count","hcahps_measure_count","readmissions_record_count","readmissions_measure_count","performance_data_status"
+"220062",ADCARE HOSPITAL OF WORCESTER INC,WORCESTER,WORCESTER,Acute Care Hospitals,Proprietary,false,,Not Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"220029",ANNA JAQUES HOSPITAL,NEWBURYPORT,ESSEX,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,813054,41.2,101883.0,9.4,2.8,91.4,18.5,68,68,14,14,Both Available
+"224021",ARBOUR-FULLER HOSPITAL,SOUTH ATTLEBORO,BRISTOL,Psychiatric,Proprietary,false,,Not Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,0,0,0,0,No Performance Data
+"224013",ARBOUR HOSPITAL,BOSTON,SUFFOLK,Psychiatric,Proprietary,false,,Not Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,0,0,0,0,No Performance Data
+"224018",ARBOUR HUMAN RESOURCE INSTITUTE,BROOKLINE,NORFOLK,Psychiatric,Proprietary,false,,Not Available,730082,40.9,130739.0,6.7,1.9,94.2,17.8,0,0,0,0,No Performance Data
+"221303",ATHOL MEMORIAL HOSPITAL,ATHOL,WORCESTER,Critical Access Hospitals,Voluntary non-profit - Private,true,2,Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"220016",BAYSTATE FRANKLIN MEDICAL CENTER,GREENFIELD,FRANKLIN,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,70944,47.2,74907.0,12.1,2.1,89.9,24.6,68,68,14,14,Both Available
+"220077",BAYSTATE MEDICAL CENTER,SPRINGFIELD,HAMPDEN,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,462815,40.0,71306.0,16.3,3.0,87.3,18.3,68,68,14,14,Both Available
+"220065",BAYSTATE NOBLE HOSPITAL,WESTFIELD,HAMPDEN,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,462815,40.0,71306.0,16.3,3.0,87.3,18.3,68,68,14,14,Both Available
+"220030",BAYSTATE WING HOSPITAL,PALMER,HAMPDEN,Acute Care Hospitals,Voluntary non-profit - Other,true,4,Available,462815,40.0,71306.0,16.3,3.0,87.3,18.3,68,68,14,14,Both Available
+"22001F",BEDFORD VA MEDICAL CENTER,BEDFORD,MIDDLESEX,Acute Care - Veterans Administration,Veterans Health Administration,false,,Not Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"220046",BERKSHIRE MEDICAL CENTER,PITTSFIELD,BERKSHIRE,Acute Care Hospitals,Voluntary non-profit - Other,true,4,Available,129430,47.3,76013.0,11.4,1.7,89.3,25.0,68,68,14,14,Both Available
+"220108",BETH ISRAEL DEACONESS HOSPITAL - MILTON,MILTON,NORFOLK,Acute Care Hospitals,Government - Federal,true,4,Available,730082,40.9,130739.0,6.7,1.9,94.2,17.8,68,68,14,14,Both Available
+"220083",BETH ISRAEL DEACONESS HOSPITAL - NEEDHAM,NEEDHAM,NORFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,5,Available,730082,40.9,130739.0,6.7,1.9,94.2,17.8,68,68,14,14,Both Available
+"220060",BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH,PLYMOUTH,PLYMOUTH,Acute Care Hospitals,Voluntary non-profit - Private,true,4,Available,535075,43.0,114201.0,7.1,2.5,92.0,19.8,68,68,14,14,Both Available
+"220086",BETH ISRAEL DEACONESS MEDICAL CENTER,BOSTON,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"223302",BOSTON CHILDREN'S HOSPITAL,BOSTON,SUFFOLK,Childrens,Voluntary non-profit - Private,true,,Not Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220031",BOSTON MEDICAL CENTER,BOSTON,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220036",BOSTON MEDICAL CENTER-BRIGHTON,BRIGHTON,SUFFOLK,Acute Care Hospitals,Proprietary,true,3,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"224022",BOURNEWOOD HOSPITAL,BROOKLINE,MIDDLESEX,Psychiatric,Proprietary,false,,Not Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,0,0,0,0,No Performance Data
+"220110",BRIGHAM AND WOMEN'S HOSPITAL,BOSTON,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,5,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220119",BRIGHAM AND WOMEN FAULKNER HOSPITAL,JAMAICA PLAIN,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,5,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220073",BROWN UNIVERSITY HEALTH MORTON HOSPITAL,TAUNTON,BRISTOL,Acute Care Hospitals,Proprietary,true,1,Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,68,68,14,14,Both Available
+"220011",CAMBRIDGE HEALTH ALLIANCE,CAMBRIDGE,MIDDLESEX,Acute Care Hospitals,Government - Local,true,3,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"224031",CAPE COD & ISLANDS COMMUNITY MENTAL HEALTH CENTER,POCASSET,BARNSTABLE,Psychiatric,Government - State,false,,Not Available,231668,55.4,95241.0,7.7,2.7,93.7,33.1,0,0,0,0,No Performance Data
+"220012",CAPE COD HOSPITAL,HYANNIS,BARNSTABLE,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,231668,55.4,95241.0,7.7,2.7,93.7,33.1,68,68,14,14,Both Available
+"220017",CARNEY HOSPITAL,BOSTON,SUFFOLK,Acute Care Hospitals,Proprietary,true,,Not Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220015","COOLEY DICKINSON HOSPITAL INC,THE",NORTHAMPTON,HAMPSHIRE,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,162028,37.4,87001.0,11.3,1.7,91.5,19.4,68,68,14,14,Both Available
+"224028",DR JOHN C CORRIGAN MENTAL HEALTH CENTER,FALL RIVER,BRISTOL,Psychiatric,Government - State,false,,Not Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,0,0,0,0,No Performance Data
+"224040",DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER,BOSTON,SUFFOLK,Psychiatric,Government - State,false,,Not Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,0,0,0,0,No Performance Data
+"220084",EMERSON HOSPITAL -,W CONCORD,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,5,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"221302",FAIRVIEW HOSPITAL,GREAT BARRINGTON,BERKSHIRE,Critical Access Hospitals,Voluntary non-profit - Private,true,5,Available,129430,47.3,76013.0,11.4,1.7,89.3,25.0,68,68,14,14,Both Available
+"220135",FALMOUTH HOSPITAL,FALMOUTH,BARNSTABLE,Acute Care Hospitals,Voluntary non-profit - Private,true,4,Available,231668,55.4,95241.0,7.7,2.7,93.7,33.1,68,68,14,14,Both Available
+"223300",FRANCISCAN CHILDREN'S HOSPITAL & REHAB CENTER,BRIGHTON,SUFFOLK,Childrens,Voluntary non-profit - Private,false,,Not Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220111",GOOD SAMARITAN MEDICAL CENTER,BROCKTON,PLYMOUTH,Acute Care Hospitals,Proprietary,true,2,Available,535075,43.0,114201.0,7.1,2.5,92.0,19.8,68,68,14,14,Both Available
+"220095",HEYWOOD HOSPITAL -,GARDNER,WORCESTER,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"220080",HOLY FAMILY HOSPITAL,METHUEN,ESSEX,Acute Care Hospitals,Proprietary,true,2,Available,813054,41.2,101883.0,9.4,2.8,91.4,18.5,68,68,14,14,Both Available
+"220024",HOLYOKE MEDICAL CENTER,HOLYOKE,HAMPDEN,Acute Care Hospitals,Voluntary non-profit - Private,true,4,Available,462815,40.0,71306.0,16.3,3.0,87.3,18.3,68,68,14,14,Both Available
+"224045",HOSPITAL FOR BEHAVIORAL MEDICINE,WORCESTER,WORCESTER,Psychiatric,Proprietary,false,,Not Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,0,0,0,0,No Performance Data
+"220171","LAHEY HOSPITAL & MEDICAL CENTER, BURLINGTON",BURLINGTON,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,4,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"220063",LOWELL GENERAL HOSPITAL,LOWELL,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"221300",MARTHA'S VINEYARD HOSPITAL INC,OAK BLUFFS,DUKES,Critical Access Hospitals,Voluntary non-profit - Private,true,4,Available,20933,50.7,125786.0,4.4,2.1,92.4,26.5,68,68,14,14,Both Available
+"220075",MASSACHUSETTS EYE AND EAR INFIRMARY -,BOSTON,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,,Not Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220071",MASSACHUSETTS GENERAL HOSPITAL,BOSTON,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,5,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"224007",MCLEAN HOSPITAL CORPORATION,BELMONT,MIDDLESEX,Psychiatric,Voluntary non-profit - Private,false,,Not Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,0,0,0,0,No Performance Data
+"220070",MELROSEWAKEFIELD HEALTHCARE,MELROSE,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"220066",MERCY MEDICAL CTR,SPRINGFIELD,HAMPDEN,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,462815,40.0,71306.0,16.3,3.0,87.3,18.3,68,68,14,14,Both Available
+"220010",MERRIMACK HEALTH LAWRENCE HOSPITAL,LAWRENCE,ESSEX,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,813054,41.2,101883.0,9.4,2.8,91.4,18.5,68,68,14,14,Both Available
+"220175",METROWEST MEDICAL CENTER,FRAMINGHAM,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,1,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"220090",MILFORD REGIONAL MEDICAL CENTER,MILFORD,WORCESTER,Acute Care Hospitals,Voluntary non-profit - Other,true,4,Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"224046",MIRAVISTA BEHAVIORAL HEALTH CENTER,HOLYOKE,HAMPDEN,Psychiatric,Proprietary,false,,Not Available,462815,40.0,71306.0,16.3,3.0,87.3,18.3,0,0,0,0,No Performance Data
+"220002",MOUNT AUBURN HOSPITAL,CAMBRIDGE,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,4,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"220177",NANTUCKET COTTAGE HOSPITAL,NANTUCKET,NANTUCKET,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,14483,42.4,139688.0,3.2,7.8,95.0,16.1,68,68,14,14,Both Available
+"220098",NASHOBA VALLEY MEDICAL CENTER,AYER,MIDDLESEX,Acute Care Hospitals,Proprietary,true,,Not Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"220088",NEW ENGLAND BAPTIST HOSPITAL,BOSTON,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,false,5,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220101",NEWTON-WELLESLEY HOSPITAL,NEWTON,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,5,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"221304",NORTH ADAMS REGIONAL HOSPITAL CORPORATION,NORTH ADAMS,BERKSHIRE,Critical Access Hospitals,Government - Federal,true,,Not Available,129430,47.3,76013.0,11.4,1.7,89.3,25.0,68,68,14,14,Both Available
+"220035",NORTH SHORE MEDICAL CENTER -,SALEM,ESSEX,Acute Care Hospitals,Voluntary non-profit - Private,true,5,Available,813054,41.2,101883.0,9.4,2.8,91.4,18.5,68,68,14,14,Both Available
+"22009F",NORTHAMPTON VA MEDICAL CENTER,LEEDS,HAMPSHIRE,Acute Care - Veterans Administration,Veterans Health Administration,false,,Not Available,162028,37.4,87001.0,11.3,1.7,91.5,19.4,68,68,14,14,Both Available
+"220033",NORTHEAST HOSPITAL CORPORATION,BEVERLY,ESSEX,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,813054,41.2,101883.0,9.4,2.8,91.4,18.5,68,68,14,14,Both Available
+"220126",NORWOOD HOSPITAL,NORWOOD,NORFOLK,Acute Care Hospitals,Proprietary,true,,Not Available,730082,40.9,130739.0,6.7,1.9,94.2,17.8,68,68,14,14,Both Available
+"220020",SAINT ANNE'S HOSPITAL,FALL RIVER,BRISTOL,Acute Care Hospitals,Proprietary,true,3,Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,68,68,14,14,Both Available
+"220052",SIGNATURE HEALTHCARE BROCKTON HOSPITAL,BROCKTON,PLYMOUTH,Acute Care Hospitals,Voluntary non-profit - Other,true,3,Available,535075,43.0,114201.0,7.1,2.5,92.0,19.8,68,68,14,14,Both Available
+"220100",SOUTH SHORE HOSPITAL,SOUTH WEYMOUTH,NORFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,730082,40.9,130739.0,6.7,1.9,94.2,17.8,68,68,14,14,Both Available
+"224041",SOUTHCOAST BEHAVIORAL HEALTH,DARTMOUTH,BRISTOL,Psychiatric,Proprietary,false,,Not Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,0,0,0,0,No Performance Data
+"220074",SOUTHCOAST HOSPITALS GROUP,FALL RIVER,BRISTOL,Acute Care Hospitals,Voluntary non-profit - Private,true,4,Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,68,68,14,14,Both Available
+"220176",ST VINCENT HOSPITAL,WORCESTER,WORCESTER,Acute Care Hospitals,Proprietary,true,2,Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"220008",STURDY MEMORIAL HOSPITAL,ATTLEBORO,BRISTOL,Acute Care Hospitals,Voluntary non-profit - Other,true,3,Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,68,68,14,14,Both Available
+"224043",TARAVISTA BEHAVIORAL HEALTH CENTER,DEVENS,WORCESTER,Psychiatric,Proprietary,false,,Not Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,0,0,0,0,No Performance Data
+"224001",TAUNTON STATE HOSPITAL,TAUNTON,BRISTOL,Psychiatric,Government - State,false,,Not Available,582270,40.9,85625.0,11.3,3.3,88.6,17.8,0,0,0,0,No Performance Data
+"223304",THE SHRINERS' HOSPITAL FOR CHILDREN - BOSTON,BOSTON,SUFFOLK,Childrens,Proprietary,false,,Not Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220116",TUFTS MEDICAL CENTER,BOSTON,SUFFOLK,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"220019",UMASS MEMORIAL HEALTH - HARRINGTON HOSPITAL,SOUTHBRIDGE,WORCESTER,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"220001",UMASS MEMORIAL HEALTHALLIANCE HOSPITALS,LEOMINSTER,WORCESTER,Acute Care Hospitals,Voluntary non-profit - Other,true,3,Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"220049",UMASS MEMORIAL HEALTHCARE-MARLBOROUGH HOSPITAL,MARLBOROUGH,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,2,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"220163",UMASS MEMORIAL MEDICAL CENTER/UNIVERSITY CAMPUS,WORCESTER,WORCESTER,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,68,68,14,14,Both Available
+"22010F",VA BOSTON HEALTHCARE SYSTEM - JAMAICA PLAIN,JAMAICA PLAIN,SUFFOLK,Acute Care - Veterans Administration,Veterans Health Administration,true,4,Available,785121,33.9,95631.0,16.2,3.1,90.3,13.3,68,68,14,14,Both Available
+"224047",VALLEY SPRINGS BEHAVIORAL HEALTH HOSPITAL,HOLYOKE,HAMPDEN,Psychiatric,Proprietary,false,,Not Available,462815,40.0,71306.0,16.3,3.0,87.3,18.3,0,0,0,0,No Performance Data
+"224038","WALDEN BEHAVIORAL CARE, LLC",DEDHAM,NORFOLK,Psychiatric,Government - Federal,false,,Not Available,730082,40.9,130739.0,6.7,1.9,94.2,17.8,0,0,0,0,No Performance Data
+"224044",WESTBOROUGH BEHAVIORAL HEALTHCARE HOSPITAL LLC,WESTBOROUGH,WORCESTER,Psychiatric,Proprietary,false,,Not Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,0,0,0,0,No Performance Data
+"224023",WESTWOOD PEMBROKE HEALTH SYSTEMS,WESTWOOD,NORFOLK,Psychiatric,Proprietary,true,,Not Available,730082,40.9,130739.0,6.7,1.9,94.2,17.8,0,0,0,0,No Performance Data
+"224039",WHITTIER PAVILION,HAVERHILL,ESSEX,Psychiatric,Proprietary,false,,Not Available,813054,41.2,101883.0,9.4,2.8,91.4,18.5,0,0,0,0,No Performance Data
+"220105",WINCHESTER HOSPITAL,WINCHESTER,MIDDLESEX,Acute Care Hospitals,Voluntary non-profit - Private,true,3,Available,1638365,38.9,130847.0,7.7,2.4,94.2,16.3,68,68,14,14,Both Available
+"224032",WORCESTER RECOVERY CENTER AND HOSPITAL,WORCESTER,WORCESTER,Psychiatric,Government - State,false,,Not Available,867788,40.2,95939.0,10.3,2.5,91.8,17.0,0,0,0,0,No Performance Data
